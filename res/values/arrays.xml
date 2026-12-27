@@ -5,6 +5,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <array name="partner_wallpapers" translatable="false">
+        <item>scalar_light</item>
         <item>ascension_blaze</item>
         <item>ascension_ice</item>
         <item>ascension_mist</item>
